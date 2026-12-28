@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HM.Weblab | Landing pages e websites por Hian Mendes</title>
+<meta name="description" content="Landing pages e websites com design autoral, carregamento rápido e foco em conversão.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  let t; try { t = localStorage.getItem('tema'); } catch {}
+  document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+</script>
+</head>
+<body>
+<header class="dock">
+  <a class="logo" href="#topo"><img src="img/logo.png" alt="" width="44"><span>HM<b>.</b>Weblab<small><i></i>disponível para projetos</small></span></a>
+  <nav aria-label="Principal"><a href="#projetos">Projetos</a><a href="#stack">Stack</a><a href="#processo">Processo</a></nav>
+  <div class="actions"><button id="theme" type="button" aria-label="Alternar tema">☀</button><a class="btn btn-sm" href="https://wa.me/5579981592660?text=Oi%2C%20Hian!%20Quero%20um%20or%C3%A7amento%20de%20landing%20page." target="_blank" rel="noopener noreferrer">Vamos criar a sua página?</a></div>
+</header>
+
+<main id="topo">
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="tag">[ ENGENHARIA WEB &amp; INTERFACES ]</p>
+      <h1>Sua ideia vira uma página <em>rápida</em> que <em>converte</em>.</h1>
+      <p class="lead">Landing pages e websites com design autoral, carregamento ágil e um caminho claro até o contato.</p>
+      <a class="btn" href="https://wa.me/5579981592660?text=Oi%2C%20Hian!%20Quero%20um%20or%C3%A7amento%20de%20landing%20page." target="_blank" rel="noopener noreferrer">Vamos criar a sua página?</a>
+    </div>
+    <div class="stage" id="stage">
+      <div class="scene" role="img" aria-label="Mockup de uma landing page separado em camadas: estrutura, conteúdo e chamada para ação">
+        <div class="layer base" aria-hidden="true">
+          <i class="box a" data-tag="&lt;header&gt;"></i><i class="box b" data-tag="&lt;section&gt;"></i><i class="box c" data-tag=".grid"></i>
+        </div>
+        <div class="layer mid" aria-hidden="true">
+          <div class="m-nav" data-tag="&lt;nav&gt;"><b>suamarca</b><i></i><i></i><i></i></div>
+          <div class="glass m-visual" data-tag="&lt;figure&gt;"><span></span></div>
+          <div class="m-grid" data-tag="display: grid"><div class="glass"></div><div class="glass"></div><div class="glass"></div></div>
+        </div>
+        <div class="layer front" aria-hidden="true">
+          <p class="m-title" data-tag="&lt;h1&gt;">Sua marca,<br><em>em destaque.</em></p>
+          <span class="m-btn" data-tag="&lt;button&gt;">Agendar agora</span>
+        </div>
+      </div>
+      <div class="mode" role="group" aria-label="Modo de visualização">
+        <button type="button" aria-pressed="true" data-mode="design">Design</button>
+        <button type="button" aria-pressed="false" data-mode="xray">Raio-X</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-label="Landing pages, websites autorais, HTML, CSS, Python, IA, performance e design responsivo">
+    <div class="track" aria-hidden="true">
+      <span>LANDING PAGES • WEBSITES AUTORAIS • HTML • CSS • PYTHON • IA • PERFORMANCE • DESIGN RESPONSIVO •&nbsp;</span>
+      <span>LANDING PAGES • WEBSITES AUTORAIS • HTML • CSS • PYTHON • IA • PERFORMANCE • DESIGN RESPONSIVO •&nbsp;</span>
+    </div>
+  </div>
+
+  <section id="projetos" class="wrap section">
+    <p class="tag">// projetos</p>
+    <h2 class="reveal">Projetos na bancada</h2>
+    <div class="bento">
+      <!-- EDITE: troque href, título, tags e a imagem (--img: url('img/arquivo.webp')) -->
+      <a class="card big reveal" href="http://bylarybarros.vercel.app/" style="--img: url('img/bylarybarros.webp')">
+        <div class="shot"></div><span class="open">Ver projeto ↗</span>
+        <h3>By.LaryBarros</h3><p class="tags">portfólio · storymaker · interativo</p>
+      </a>
+      <a class="card reveal" href="#" style="--img:none">
+        <div class="shot"></div><span class="open">Ver projeto ↗</span>
+        <h3>Projeto 2</h3><p class="tags">***</p>
+      </a>
+      <a class="card reveal" href="#" style="--img:none">
+        <div class="shot"></div><span class="open">Ver projeto ↗</span>
+        <h3>Projeto 3</h3><p class="tags">***</p>
+      </a>
+      <a class="card wide reveal" href="#contato">
+        <span class="open">Começar ↗</span>
+        <h3>O próximo pode ser o seu</h3><p class="tags">seu negócio · sua identidade</p>
+      </a>
+    </div>
+  </section>
+
+  <section id="stack" class="wrap section">
+    <p class="tag">// stack</p>
+    <h2 class="reveal">O que cada ferramenta faz pelo seu site</h2>
+    <div class="terminal reveal">
+      <div class="tabs" role="tablist" aria-label="Tecnologias">
+        <button role="tab" id="t-html" aria-selected="true" aria-controls="panel" data-k="html">HTML</button>
+        <button role="tab" id="t-css" aria-selected="false" aria-controls="panel" data-k="css" tabindex="-1">CSS</button>
+        <button role="tab" id="t-Js" aria-selected="false" aria-controls="panel" data-k="Js" tabindex="-1">JavaScript</button>
+        <button role="tab" id="t-py" aria-selected="false" aria-controls="panel" data-k="py" tabindex="-1">Python</button>
+        <button role="tab" id="t-ia" aria-selected="false" aria-controls="panel" data-k="ia" tabindex="-1">IA</button>
+      </div>
+      <div class="panel" id="panel" role="tabpanel" aria-labelledby="t-html" tabindex="0">
+        <pre><code id="code">&lt;main&gt;
+  &lt;h1&gt;Sua oferta, clara&lt;/h1&gt;
+&lt;/main&gt;</code></pre>
+        <h3 id="ptitle">Estrutura que o Google entende</h3>
+        <p id="ptext">Marcação semântica e organizada: a página carrega leve, fica acessível e ajuda na busca.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section about reveal">
+    <img src="img/hian.webp" alt="Retrato de Hian Mendes sorrindo, de óculos e camiseta preta" width="800" height="1000" loading="lazy">
+    <div>
+      <h2>Quem está na bancada</h2>
+      <p>Sou o Hian Mendes, desenvolvedor web e estudante de Engenharia de Produção na UFS. Uno organização de processos e código para criar páginas com um objetivo claro.</p>
+      <p>Você fala direto comigo, do primeiro briefing à publicação.</p>
+    </div>
+  </section>
+
+  <section id="processo" class="wrap section">
+    <p class="tag">// processo</p>
+    <h2 class="reveal">Do briefing ao ar</h2>
+    <ol class="flow reveal">
+      <li><b>01. Estratégia</b>Entendo seu público, sua oferta e a ação que a página precisa gerar.</li>
+      <li><b>02. Design &amp; Código</b>Crio um visual próprio e programo pensando primeiro no celular.</li>
+      <li><b>03. Publicação</b>Testo, coloco no ar e entrego o link pronto para divulgar.</li>
+    </ol>
+    <div class="final reveal" id="contato">
+      <div>
+      <h2>Tire a ideia do papel.</h2>
+      <p>Me conte o que você vende. A conversa começa no WhatsApp.</p>
+      <a class="btn" href="https://wa.me/5579981592660?text=Oi%2C%20Hian!%20Quero%20um%20or%C3%A7amento%20de%20landing%20page." target="_blank" rel="noopener noreferrer">Vamos criar a sua página?</a>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i><span>suamarca.com.br</span></div>
+        <div class="screen"><b></b><b></b><em></em><div><s></s><s></s><s></s></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p class="giant" aria-hidden="true">HM.Weblab</p>
+  <a class="mail" href="mailto:seuemail@exemplo.com">seuemail@exemplo.com</a>
+  <div class="social">
+    <a href="https://instagram.com/HM.Weblab" target="_blank" rel="noopener noreferrer">Instagram @HM.Weblab</a>
+    <a href="https://github.com/SEU-USUARIO" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://linkedin.com/in/SEU-USUARIO" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  </div>
+  <p>Projetado e programado por Hian Mendes · HM.Weblab · 2026</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
