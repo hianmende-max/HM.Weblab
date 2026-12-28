@@ -161,7 +161,7 @@ footer{margin-top:90px;padding-block:40px;border-top:1px dashed var(--violet);di
 .m-title em{font-style:normal;color:#00D4FF}
 .m-btn{top:52%;left:8%;background:#FF7A59;color:#0B1026;font-weight:700;font-size:3.6cqw;padding:2.6cqw 5cqw;border-radius:2cqw}
 
-.mode{display:flex;width:max-content;margin:28px auto 0;padding:4px;border:1px solid var(--line);border-radius:99px;background:var(--surface);position:relative}
+.mode{display:flex;width:max-content;margin:28px auto 0;padding:10px;border:1px solid var(--line);border-radius:99px;background:var(--surface);position:relative}
 .mode button{border:0;background:none;color:var(--muted);font:.75rem var(--mono);padding:8px 18px;border-radius:99px;cursor:pointer}
 .mode button[aria-pressed=true]{background:#6C5CE7;color:#fff}
 
